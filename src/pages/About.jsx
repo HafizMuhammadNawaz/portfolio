@@ -56,7 +56,7 @@ export default function About() {
 
               <a
                 href={profile.resumeUrl}
-                download="Hafiz-Muhammad-Nawaz-Resume.pdf"
+                download={profile.resumeFileName}
                 target="_blank"
                 rel="noreferrer"
                 className="mt-6 flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-cyan-500 to-blue-600 px-5 py-3 text-sm font-semibold text-white shadow-md shadow-blue-500/20 transition hover:from-cyan-600 hover:to-blue-700"

@@ -62,7 +62,7 @@ export default function Home() {
 
               <a
                 href={profile.resumeUrl}
-                download="Hafiz-Muhammad-Nawaz-Resume.pdf"
+                download={profile.resumeFileName}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center gap-2 rounded-full border border-slate-200 bg-white px-6 py-3.5 text-sm font-semibold text-black shadow-xs transition hover:border-blue-300 hover:bg-sky-50/60"
